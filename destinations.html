@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AirAsia Destinations & Multimedia Gallery — Filterable ASEAN & Asia-Pacific routes, promo video with captions, and cabin boarding chime audio.">
+  <meta name="author" content="IMD318 Group Project Team (UiTM)">
+  <title>Destinations &amp; Multimedia — AirAsia Corporate Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">AIRASIA</div>
+
+  <!-- Accessibility Utility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <div class="container a11y-bar-inner">
+      <div class="a11y-group">
+        <span class="a11y-label">Accessibility:</span>
+        <button id="a11y-text-only" class="a11y-btn" type="button" aria-pressed="false">Text-Only Mode</button>
+        <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false">High Contrast</button>
+        <button id="a11y-motion" class="a11y-btn" type="button" aria-pressed="false">Reduce Motion</button>
+        <button id="a11y-font-dec" class="a11y-btn" type="button" aria-label="Decrease text size">A-</button>
+        <button id="a11y-font-inc" class="a11y-btn" type="button" aria-label="Increase text size">A+</button>
+        <button id="a11y-reset" class="a11y-btn" type="button">Reset</button>
+      </div>
+      <div class="a11y-group">
+        <a href="sitemap.html#accessibility" class="a11y-link">Assistive Software &amp; Help</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>AirAsia<span class="brand-sub">Corporate Portal</span></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="destinations.html" class="active" aria-current="page">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-login>
+          <span id="member-status-badge">Member Login</span>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow" data-hero-anim>Route Network &amp; Media Hub</span>
+          <h1 data-hero-anim>Explore Over 130 Cities Across Asia-Pacific.</h1>
+          <p class="lead" style="margin-top:16px;" data-hero-anim>
+            Filter our flagship routes by region, experience our 3D perspective cards, and preview AirAsia's multimedia video and cabin boarding chime below.
+          </p>
+        </div>
+        <div class="page-hero-img" data-hero-anim>
+          <img src="assets/images/dest-kl.jpg" alt="Kuala Lumpur skyline at golden hour — AirAsia primary international hub">
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Destination Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Interactive Filter</span>
+            <h2>Featured Destinations</h2>
+            <p>Click a region pill to filter routes instantly.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter destinations by region" data-reveal>
+          <button class="filter-btn active" type="button" data-filter="all">All Regions</button>
+          <button class="filter-btn" type="button" data-filter="domestic">Malaysia Domestic</button>
+          <button class="filter-btn" type="button" data-filter="asean">ASEAN</button>
+          <button class="filter-btn" type="button" data-filter="longhaul">East Asia &amp; Long-Haul</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card tilt-card dest-card" data-region="domestic" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/dest-kl.jpg" alt="Kuala Lumpur Twin Towers and green park at golden hour" loading="lazy">
+              <span class="card-badge">DOMESTIC HUB</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">KUL • MALAYSIA</div>
+              <h3>Kuala Lumpur</h3>
+              <p>AirAsia's global headquarters (RedQ) and KLIA Terminal 2 super-hub linking domestic and international routes.</p>
+            </div>
+          </article>
+
+          <article class="card tilt-card dest-card" data-region="domestic" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/dest-langkawi.jpg" alt="Langkawi turquoise tropical beaches and green islands from above" loading="lazy">
+              <span class="card-badge">FROM RM 89</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">LGK • MALAYSIA</div>
+              <h3>Langkawi</h3>
+              <p>Multiple daily A320 flights from KUL to Kedah's famous UNESCO Global Geopark island paradise.</p>
+            </div>
+          </article>
+
+          <article class="card tilt-card dest-card" data-region="asean" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/dest-bali.jpg" alt="Bali dramatic coastal cliffs overlooking turquoise Indian Ocean waves" loading="lazy">
+              <span class="card-badge">FROM RM 249</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">DPS • INDONESIA</div>
+              <h3>Bali (Denpasar)</h3>
+              <p>Frequent direct flights connecting travellers to Uluwatu surf breaks, Ubud culture, and beachfront retreats.</p>
+            </div>
+          </article>
+
+          <article class="card tilt-card dest-card" data-region="longhaul" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/dest-tokyo.jpg" alt="Tokyo modern city skyline with Mount Fuji in the background" loading="lazy">
+              <span class="card-badge">FROM RM 689</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">HND • JAPAN (AIRASIA X)</div>
+              <h3>Tokyo Haneda</h3>
+              <p>Direct Airbus A330 widebody flights offering Quiet Zone and Premium Flatbed cabins to Japan's capital.</p>
+            </div>
+          </article>
+
+          <article class="card tilt-card dest-card" data-region="asean" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/about-terminal.jpg" alt="Modern airport terminal lounge with red-and-white aircraft parked at the gate" loading="lazy">
+              <span class="card-badge">FROM RM 129</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">SIN • SINGAPORE</div>
+              <h3>Singapore Changi</h3>
+              <p>High-frequency shuttle flights connecting Kuala Lumpur and Singapore for business and weekend travellers.</p>
+            </div>
+          </article>
+
+          <article class="card tilt-card dest-card" data-region="longhaul" data-reveal>
+            <div class="card-media">
+              <img src="assets/images/hero-aircraft.jpg" alt="Red-and-white commercial jet climbing above sunlit clouds" loading="lazy">
+              <span class="card-badge">FROM RM 899</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">SYD • AUSTRALIA (AIRASIA X)</div>
+              <h3>Sydney</h3>
+              <p>Seamless Fly-Thru connections from across Malaysia and ASEAN straight to Sydney Kingsford Smith Airport.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multimedia Showcase (Frosted Glass Band) -->
+    <section id="multimedia" class="section section-glass-band">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2>Experience AirAsia in Sight &amp; Sound</h2>
+            <p>All video and audio assets are hosted locally inside <code>assets/</code> with WCAG-compliant captions and text transcripts.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <!-- Local HTML5 Video -->
+          <div data-reveal>
+            <div class="media-frame">
+              <video controls preload="metadata" poster="assets/images/hero-aircraft.jpg">
+                <source src="assets/video/airasia-promo.mp4" type="video/mp4">
+                <track kind="captions" src="assets/video/airasia-promo.vtt" srclang="en" label="English Captions" default>
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+            <div class="transcript-box" style="margin-top:14px;">
+              <strong>Video Transcript:</strong> "Welcome aboard AirAsia — Now Everyone Can Fly. Connecting Kuala Lumpur to over 130 destinations across ASEAN, Japan, and Australia. Enjoy Santan in-flight dining, modern Airbus efficiency, and seamless AirAsia MOVE digital travel."
+            </div>
+          </div>
+
+          <!-- Local HTML5 Audio -->
+          <div class="audio-card" data-reveal>
+            <span class="eyebrow">In-Flight Audio</span>
+            <h3>AirAsia Boarding Chime &amp; Cabin Ambience</h3>
+            <p style="color:var(--ink-secondary);margin-top:8px;">
+              Press play to listen to our custom-synthesized 4-tone aviation boarding chime (<code>assets/audio/boarding-chime.wav</code>).
+            </p>
+            <audio controls preload="metadata">
+              <source src="assets/audio/boarding-chime.wav" type="audio/wav">
+              Your browser does not support HTML5 audio.
+            </audio>
+            <div class="transcript-box">
+              <strong>Audio Description:</strong> Ascending four-note harmonic aviation chime (C5 → E5 → G5 → C6) layered over a gentle warm cabin pad signalling boarding readiness for Flight AK 6320.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Route Data & Collection Dates Table -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Data Transparency</span>
+            <h2>Route Schedule &amp; Data Collection Log</h2>
+            <p>Key route metrics compiled for our IMD318 corporate website project with explicit data collection dates.</p>
+          </div>
+        </div>
+        <div class="table-wrap" data-reveal>
+          <table>
+            <thead>
+              <tr>
+                <th>Route</th>
+                <th>Flight Code</th>
+                <th>Avg. Flight Time</th>
+                <th>Aircraft Type</th>
+                <th>Data Collected</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Kuala Lumpur (KUL) → Langkawi (LGK)</td>
+                <td>AK 6320</td>
+                <td>1h 05m</td>
+                <td>Airbus A320neo</td>
+                <td>3 Dec 2026</td>
+              </tr>
+              <tr>
+                <td>Kuala Lumpur (KUL) → Singapore (SIN)</td>
+                <td>AK 701</td>
+                <td>1h 05m</td>
+                <td>Airbus A320</td>
+                <td>3 Dec 2026</td>
+              </tr>
+              <tr>
+                <td>Kuala Lumpur (KUL) → Bali (DPS)</td>
+                <td>AK 376</td>
+                <td>3h 05m</td>
+                <td>Airbus A320neo</td>
+                <td>4 Dec 2026</td>
+              </tr>
+              <tr>
+                <td>Kuala Lumpur (KUL) → Tokyo (HND)</td>
+                <td>D7 522</td>
+                <td>7h 05m</td>
+                <td>Airbus A330-300</td>
+                <td>4 Dec 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AirAsia Corporate Portal</h4>
+          <p style="font-size:0.9rem;color:#CBD5E1;margin-bottom:14px;">Academic corporate website project representing AirAsia Berhad (Capital A), developed for <strong>IMD318</strong>, UiTM.</p>
+          <p style="font-size:0.82rem;color:#94A3B8;"><strong>Statement of Responsibility:</strong> Created by IMD318 Group Project Team (6 Members).</p>
+        </div>
+        <div>
+          <h4>Site Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About AirAsia</a></li>
+            <li><a href="services.html">Flights &amp; Services</a></li>
+            <li><a href="destinations.html">Destinations &amp; Media</a></li>
+            <li><a href="contact.html">Contact &amp; Guestbook</a></li>
+            <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>External Resources</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.airasia.com" target="_blank" rel="noopener noreferrer">AirAsia Official Website ↗</a></li>
+            <li><a href="https://www.malaysia.travel" target="_blank" rel="noopener noreferrer">Tourism Malaysia ↗</a></li>
+            <li><a href="https://www.caam.gov.my" target="_blank" rel="noopener noreferrer">CAAM Malaysia ↗</a></li>
+            <li><a href="https://www.nvaccess.org" target="_blank" rel="noopener noreferrer">NVDA Screen Reader ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Publication &amp; Data Dates</h4>
+          <div class="footer-dates">
+            <div>Created: 1 December 2026</div>
+            <div>Last Updated: 6 December 2026</div>
+            <div>Data Collected: December 2026</div>
+            <div style="margin-top:8px;"><a href="sitemap.html#authority" style="color:#FDA4AF;">View 6 Team Credentials →</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 IMD318 Group Project Team — Universiti Teknologi MARA (UiTM).</span>
+        <span>Red &amp; White Aviation Theme • WCAG 2.1 AA Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Member Login Modal -->
+  <div id="login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-dialog">
+      <button id="close-login-modal" class="modal-close" type="button" aria-label="Close login dialog">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow">AirAsia Rewards</span>
+      <h3 id="login-modal-title" style="margin-bottom:8px;">Member Portal Sign In</h3>
+      <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:20px;">Demo login to personalize your session across all pages.</p>
+      <form id="member-login-form" style="display:grid;gap:14px;">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" type="email" placeholder="traveller@airasia.example" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Minimum 4 characters" required minlength="4">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Portal</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact AirAsia Corporate Portal — Send an inquiry, sign the interactive Traveller Guestbook, or browse support FAQs.">
+  <meta name="author" content="IMD318 Group Project Team (UiTM)">
+  <title>Contact &amp; Guestbook — AirAsia Corporate Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">AIRASIA</div>
+
+  <!-- Accessibility Utility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <div class="container a11y-bar-inner">
+      <div class="a11y-group">
+        <span class="a11y-label">Accessibility:</span>
+        <button id="a11y-text-only" class="a11y-btn" type="button" aria-pressed="false">Text-Only Mode</button>
+        <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false">High Contrast</button>
+        <button id="a11y-motion" class="a11y-btn" type="button" aria-pressed="false">Reduce Motion</button>
+        <button id="a11y-font-dec" class="a11y-btn" type="button" aria-label="Decrease text size">A-</button>
+        <button id="a11y-font-inc" class="a11y-btn" type="button" aria-label="Increase text size">A+</button>
+        <button id="a11y-reset" class="a11y-btn" type="button">Reset</button>
+      </div>
+      <div class="a11y-group">
+        <a href="sitemap.html#accessibility" class="a11y-link">Assistive Software &amp; Help</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>AirAsia<span class="brand-sub">Corporate Portal</span></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-login>
+          <span id="member-status-badge">Member Login</span>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-hero-anim>Guest Support &amp; Community</span>
+        <h1 data-hero-anim>Connect With AirAsia &amp; Sign Our Guestbook.</h1>
+        <p class="lead" style="margin-top:16px;" data-hero-anim>
+          Reach our corporate headquarters at RedQ, Sepang, submit a feedback inquiry, or post your flight story in the live Traveller Guestbook below.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Form & Corporate Office Details -->
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <!-- Contact Form -->
+        <div class="panel" data-reveal>
+          <span class="eyebrow">Direct Inquiry</span>
+          <h2 style="margin-bottom:18px;">Send Us a Message</h2>
+          <form id="contact-form" style="display:grid;gap:16px;">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input id="contact-name" type="text" placeholder="e.g. Aiman Hakim" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input id="contact-email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-topic">Inquiry Category</label>
+              <select id="contact-topic">
+                <option value="general">General Corporate Inquiry</option>
+                <option value="booking">Flight &amp; Baggage Support</option>
+                <option value="accessibility">Special Assistance / OKU Support</option>
+                <option value="media">Media &amp; Academic Research</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          </form>
+        </div>
+
+        <!-- Corporate Info Cards -->
+        <div style="display:grid;gap:20px;" data-reveal>
+          <article class="card tilt-card">
+            <div class="card-body">
+              <div class="card-meta">HEADQUARTERS</div>
+              <h3>RedQ — AirAsia Global HQ</h3>
+              <p>Jalan Pekeliling 5, KLIA Terminal 2, Sepang, Selangor, Malaysia.</p>
+            </div>
+          </article>
+          <article class="card tilt-card">
+            <div class="card-body">
+              <div class="card-meta">DIGITAL SUPPORT</div>
+              <h3>Ask Bo 24/7 Virtual Assistant</h3>
+              <p>Instant self-service flight changes, baggage tracking, and refund status via AirAsia MOVE or <a href="https://support.airasia.com" target="_blank" rel="noopener noreferrer">support.airasia.com ↗</a>.</p>
+            </div>
+          </article>
+          <article class="card tilt-card">
+            <div class="card-body">
+              <div class="card-meta">PROJECT CONTACT (UiTM IMD318)</div>
+              <h3>Academic Group Inquiries</h3>
+              <p>Contact Email: <a href="mailto:imd318-airasia-group@uitm.example">imd318-airasia-group@uitm.example</a><br>Faculty of Information Management, UiTM.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Traveller Guestbook (Frosted Glass Band) -->
+    <section id="guestbook" class="section section-glass-band">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2>Traveller Stories &amp; Reviews</h2>
+            <p>Leave a review below — new entries are rendered immediately via JavaScript DOM manipulation and saved locally in your browser.</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <div class="panel" data-reveal>
+            <h3 style="margin-bottom:14px;">Sign the Guestbook</h3>
+            <form id="guestbook-form" style="display:grid;gap:14px;">
+              <div class="form-group">
+                <label for="gb-name">Your Name</label>
+                <input id="gb-name" type="text" placeholder="e.g. Farah Nabila" required>
+              </div>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="gb-route">Route Flown</label>
+                  <select id="gb-route">
+                    <option value="KUL → LGK">KUL → LGK</option>
+                    <option value="KUL → SIN">KUL → SIN</option>
+                    <option value="KUL → DPS">KUL → DPS</option>
+                    <option value="KUL → HND">KUL → HND</option>
+                    <option value="KUL → SYD">KUL → SYD</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="gb-rating">Rating</label>
+                  <select id="gb-rating">
+                    <option value="5 / 5">5 / 5 — Excellent</option>
+                    <option value="4 / 5">4 / 5 — Very Good</option>
+                    <option value="3 / 5">3 / 5 — Good</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="gb-comment">Your Experience</label>
+                <textarea id="gb-comment" rows="3" placeholder="Share what you enjoyed about your flight..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Post Review</button>
+            </form>
+          </div>
+
+          <!-- Live Guestbook Entries -->
+          <div id="guestbook-list" style="display:grid;gap:14px;" data-reveal aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Quick Answers</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="accordion" data-reveal>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>How do I request wheelchair or special assistance?</span>
+              <span class="accordion-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Guests requiring mobility or special assistance can add the request during booking or at least 4 hours before scheduled departure via AirAsia MOVE at no additional cost.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Can I change my flight date after booking?</span>
+              <span class="accordion-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Yes. Flight date and time changes can be made online up to 48 hours prior to departure via Manage My Booking, subject to fare difference and change fees.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AirAsia Corporate Portal</h4>
+          <p style="font-size:0.9rem;color:#CBD5E1;margin-bottom:14px;">Academic corporate website project representing AirAsia Berhad (Capital A), developed for <strong>IMD318</strong>, UiTM.</p>
+          <p style="font-size:0.82rem;color:#94A3B8;"><strong>Statement of Responsibility:</strong> Created by IMD318 Group Project Team (6 Members).</p>
+        </div>
+        <div>
+          <h4>Site Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About AirAsia</a></li>
+            <li><a href="services.html">Flights &amp; Services</a></li>
+            <li><a href="destinations.html">Destinations &amp; Media</a></li>
+            <li><a href="contact.html">Contact &amp; Guestbook</a></li>
+            <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>External Resources</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.airasia.com" target="_blank" rel="noopener noreferrer">AirAsia Official Website ↗</a></li>
+            <li><a href="https://support.airasia.com" target="_blank" rel="noopener noreferrer">AirAsia Support Portal ↗</a></li>
+            <li><a href="https://www.caam.gov.my" target="_blank" rel="noopener noreferrer">CAAM Malaysia ↗</a></li>
+            <li><a href="https://www.nvaccess.org" target="_blank" rel="noopener noreferrer">NVDA Screen Reader ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Publication &amp; Data Dates</h4>
+          <div class="footer-dates">
+            <div>Created: 1 December 2026</div>
+            <div>Last Updated: 6 December 2026</div>
+            <div>Data Collected: December 2026</div>
+            <div style="margin-top:8px;"><a href="sitemap.html#authority" style="color:#FDA4AF;">View 6 Team Credentials →</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 IMD318 Group Project Team — Universiti Teknologi MARA (UiTM).</span>
+        <span>Red &amp; White Aviation Theme • WCAG 2.1 AA Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Member Login Modal -->
+  <div id="login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-dialog">
+      <button id="close-login-modal" class="modal-close" type="button" aria-label="Close login dialog">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow">AirAsia Rewards</span>
+      <h3 id="login-modal-title" style="margin-bottom:8px;">Member Portal Sign In</h3>
+      <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:20px;">Demo login to personalize your session across all pages.</p>
+      <form id="member-login-form" style="display:grid;gap:14px;">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" type="email" placeholder="traveller@airasia.example" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Minimum 4 characters" required minlength="4">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Portal</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

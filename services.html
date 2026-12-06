@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AirAsia Flights & Services — Cabin classes, Santan in-flight dining, checked baggage calculator, and AirAsia MOVE digital platform.">
+  <meta name="author" content="IMD318 Group Project Team (UiTM)">
+  <title>Flights &amp; Services — AirAsia Corporate Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">AIRASIA</div>
+
+  <!-- Accessibility Utility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <div class="container a11y-bar-inner">
+      <div class="a11y-group">
+        <span class="a11y-label">Accessibility:</span>
+        <button id="a11y-text-only" class="a11y-btn" type="button" aria-pressed="false">Text-Only Mode</button>
+        <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false">High Contrast</button>
+        <button id="a11y-motion" class="a11y-btn" type="button" aria-pressed="false">Reduce Motion</button>
+        <button id="a11y-font-dec" class="a11y-btn" type="button" aria-label="Decrease text size">A-</button>
+        <button id="a11y-font-inc" class="a11y-btn" type="button" aria-label="Increase text size">A+</button>
+        <button id="a11y-reset" class="a11y-btn" type="button">Reset</button>
+      </div>
+      <div class="a11y-group">
+        <a href="sitemap.html#accessibility" class="a11y-link">Assistive Software &amp; Help</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>AirAsia<span class="brand-sub">Corporate Portal</span></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-login>
+          <span id="member-status-badge">Member Login</span>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="eyebrow" data-hero-anim>Products &amp; Ancillary Services</span>
+          <h1 data-hero-anim>Pay Only For What You Need, Enjoy Every Mile.</h1>
+          <p class="lead" style="margin-top:16px;" data-hero-anim>
+            Explore our unbundled flight experience — from ergonomic red leather cabins and hot Santan meals to flexible checked baggage and the AirAsia MOVE digital app.
+          </p>
+        </div>
+        <div class="page-hero-img" data-hero-anim>
+          <img src="assets/images/service-cabin.jpg" alt="Modern AirAsia aircraft cabin with sleek crimson red leather seats and white overhead bins">
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Service Tabs -->
+    <section class="section">
+      <div class="container" data-tabs>
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Interactive Service Explorer</span>
+            <h2>Core Offerings Across Our Ecosystem</h2>
+          </div>
+        </div>
+
+        <div class="tabs-nav" role="tablist" aria-label="AirAsia Services">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tab-cabin">Cabin &amp; Seating</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="tab-santan">Santan Dining</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="tab-move">AirAsia MOVE</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="tab-cargo">Teleport Logistics</button>
+        </div>
+
+        <!-- Tab 1: Cabin -->
+        <div id="tab-cabin" class="tab-panel active" role="tabpanel">
+          <div class="grid-2" style="align-items:center;">
+            <div>
+              <h3>Smart Cabin Comfort for Short &amp; Long Haul</h3>
+              <p style="color:var(--ink-secondary);margin:12px 0 18px;">
+                Whether flying 1 hour to Langkawi or 7 hours to Tokyo on AirAsia X, travellers can choose Standard Seats, Hot Seats with extra legroom, the tranquil Quiet Zone, or lie-flat Premium Flatbeds.
+              </p>
+              <ul style="list-style:none;display:grid;gap:10px;color:var(--ink-secondary);">
+                <li>• <strong>Hot Seats:</strong> Priority boarding &amp; extra legroom in front/exit rows.</li>
+                <li>• <strong>Quiet Zone:</strong> Soft ambient lighting for guests aged 10 and above.</li>
+                <li>• <strong>Premium Flatbed:</strong> 180° lie-flat seat with 40kg baggage &amp; meal included.</li>
+              </ul>
+            </div>
+            <div class="card tilt-card">
+              <div class="card-media">
+                <img src="assets/images/service-cabin.jpg" alt="Red leather seats inside modern AirAsia aircraft cabin" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Santan -->
+        <div id="tab-santan" class="tab-panel" role="tabpanel">
+          <div class="grid-2" style="align-items:center;">
+            <div>
+              <h3>Santan — Iconic ASEAN Flavours at 35,000 Feet</h3>
+              <p style="color:var(--ink-secondary);margin:12px 0 18px;">
+                Pre-book hot halal-certified meals online before departure to save up to 20% and guarantee your favourite Malaysian and regional dishes onboard.
+              </p>
+              <ul style="list-style:none;display:grid;gap:10px;color:var(--ink-secondary);">
+                <li>• <strong>Pak Nasser's Nasi Lemak:</strong> Signature spicy sambal, fragrant coconut rice, anchovies &amp; egg.</li>
+                <li>• <strong>Uncle Chin's Chicken Rice:</strong> Tender roasted chicken with ginger-garlic chilli sauce.</li>
+                <li>• <strong>Plant-Based &amp; Specialty Coffee:</strong> Oat milk lattes and vegetarian bento options.</li>
+              </ul>
+            </div>
+            <div class="card tilt-card">
+              <div class="card-media">
+                <img src="assets/images/service-santan.jpg" alt="Malaysian Nasi Lemak in-flight meal served on a red-and-white airline tray beside an aircraft window" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: AirAsia MOVE -->
+        <div id="tab-move" class="tab-panel" role="tabpanel">
+          <div class="grid-3">
+            <article class="card tilt-card">
+              <div class="card-body">
+                <div class="card-meta">DIGITAL CHECK-IN</div>
+                <h3>14-Day Self Check-In</h3>
+                <p>Skip airport queues by generating your mobile e-boarding pass and printing bag tags at KLIA2 kiosks.</p>
+              </div>
+            </article>
+            <article class="card tilt-card">
+              <div class="card-body">
+                <div class="card-meta">TRAVEL SUPERAPP</div>
+                <h3>Flights, Hotels &amp; Rides</h3>
+                <p>Bundle flights with curated ASEAN hotels and airport e-hailing rides in one checkout.</p>
+              </div>
+            </article>
+            <article class="card tilt-card">
+              <div class="card-body">
+                <div class="card-meta">LOYALTY</div>
+                <h3>AirAsia Rewards Points</h3>
+                <p>Earn points on every ringgit spent and redeem directly for seats, meals, or lifestyle vouchers.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 4: Teleport -->
+        <div id="tab-cargo" class="tab-panel" role="tabpanel">
+          <div class="panel">
+            <h3>Teleport — Belly-Space Cargo &amp; Next-Day ASEAN Delivery</h3>
+            <p style="color:var(--ink-secondary);margin-top:10px;">
+              Leveraging the cargo belly space of over 200 AirAsia passenger aircraft plus dedicated freighters, Teleport moves e-commerce parcels and commercial air cargo across more than 80 ASEAN cities with 24-hour cross-border turnaround.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Add-On & Baggage Calculator (Frosted Glass Band) -->
+    <section id="calculator" class="section section-glass-band">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2>Pre-Booked Baggage &amp; Add-On Calculator</h2>
+            <p>Customize your flight add-ons to see transparent pricing before checkout.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-reveal>
+          <form id="baggage-calc-form">
+            <div class="grid-3">
+              <div class="form-group">
+                <label for="calc-bag">Checked Baggage Allowance</label>
+                <select id="calc-bag">
+                  <option value="0">Cabin Only (7kg) — RM 0</option>
+                  <option value="55">20kg Checked Baggage — RM 55</option>
+                  <option value="85">30kg Checked Baggage — RM 85</option>
+                  <option value="120">40kg Checked Baggage — RM 120</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="calc-meal">Santan Pre-Booked Meal</label>
+                <select id="calc-meal">
+                  <option value="0">No Meal — RM 0</option>
+                  <option value="18">Pak Nasser Nasi Lemak Combo — RM 18</option>
+                  <option value="22">Uncle Chin Chicken Rice + Coffee — RM 22</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="calc-seat">Seat Selection</label>
+                <select id="calc-seat">
+                  <option value="0">Random Seat Assignment — RM 0</option>
+                  <option value="15">Standard Window/Aisle — RM 15</option>
+                  <option value="45">Hot Seat (Extra Legroom) — RM 45</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="result-box">
+              <div>
+                <small style="display:block;font-weight:700;color:var(--ink-secondary);">ESTIMATED ADD-ON TOTAL</small>
+                <span id="baggage-total-price" class="result-price">RM 0</span>
+                <p id="baggage-total-note" style="font-size:0.86rem;color:var(--ink-secondary);margin-top:4px;"></p>
+              </div>
+              <button type="submit" class="btn btn-primary">Confirm Add-On Estimate</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policies Accordion -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Travel Policies</span>
+            <h2>Essential Cabin &amp; Booking Guidelines</h2>
+          </div>
+        </div>
+
+        <div class="accordion" data-reveal>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>What is the free cabin baggage allowance?</span>
+              <span class="accordion-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Every guest is allowed 1 cabin bag (max 56cm × 36cm × 23cm) plus 1 small personal item (laptop bag or handbag), with a combined total weight not exceeding <strong>7kg</strong>.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>How early should I arrive at KLIA Terminal 2?</span>
+              <span class="accordion-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Arrive at least <strong>2 hours</strong> prior to domestic departures and <strong>3 hours</strong> prior to international flights. Bag drop counters close 60 minutes before scheduled departure.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>Are Santan in-flight meals Halal-certified?</span>
+              <span class="accordion-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Yes. All hot meals prepared for AirAsia Malaysia (AK) and AirAsia X (D7) departures from Malaysia are 100% Halal-certified by JAKIM.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AirAsia Corporate Portal</h4>
+          <p style="font-size:0.9rem;color:#CBD5E1;margin-bottom:14px;">Academic corporate website project representing AirAsia Berhad (Capital A), developed for <strong>IMD318</strong>, UiTM.</p>
+          <p style="font-size:0.82rem;color:#94A3B8;"><strong>Statement of Responsibility:</strong> Created by IMD318 Group Project Team (6 Members).</p>
+        </div>
+        <div>
+          <h4>Site Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About AirAsia</a></li>
+            <li><a href="services.html">Flights &amp; Services</a></li>
+            <li><a href="destinations.html">Destinations &amp; Media</a></li>
+            <li><a href="contact.html">Contact &amp; Guestbook</a></li>
+            <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>External Resources</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.airasia.com" target="_blank" rel="noopener noreferrer">AirAsia Official Website ↗</a></li>
+            <li><a href="https://www.santan.com.my" target="_blank" rel="noopener noreferrer">Santan Official ↗</a></li>
+            <li><a href="https://www.caam.gov.my" target="_blank" rel="noopener noreferrer">CAAM Malaysia ↗</a></li>
+            <li><a href="https://www.nvaccess.org" target="_blank" rel="noopener noreferrer">NVDA Screen Reader ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Publication &amp; Data Dates</h4>
+          <div class="footer-dates">
+            <div>Created: 1 December 2026</div>
+            <div>Last Updated: 6 December 2026</div>
+            <div>Data Collected: December 2026</div>
+            <div style="margin-top:8px;"><a href="sitemap.html#authority" style="color:#FDA4AF;">View 6 Team Credentials →</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 IMD318 Group Project Team — Universiti Teknologi MARA (UiTM).</span>
+        <span>Red &amp; White Aviation Theme • WCAG 2.1 AA Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Member Login Modal -->
+  <div id="login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-dialog">
+      <button id="close-login-modal" class="modal-close" type="button" aria-label="Close login dialog">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow">AirAsia Rewards</span>
+      <h3 id="login-modal-title" style="margin-bottom:8px;">Member Portal Sign In</h3>
+      <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:20px;">Demo login to personalize your session across all pages.</p>
+      <form id="member-login-form" style="display:grid;gap:14px;">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" type="email" placeholder="traveller@airasia.example" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Minimum 4 characters" required minlength="4">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Portal</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AirAsia Corporate Portal Site Map, Live Site Search Engine, Accessibility & Assistive Software Guide, Team Authority Credentials, and Publication Dates.">
+  <meta name="author" content="IMD318 Group Project Team (UiTM)">
+  <title>Site Map, Search &amp; Authority — AirAsia Corporate Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="page-curtain" class="page-curtain" aria-hidden="true">AIRASIA</div>
+
+  <!-- Accessibility Utility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility Controls">
+    <div class="container a11y-bar-inner">
+      <div class="a11y-group">
+        <span class="a11y-label">Accessibility:</span>
+        <button id="a11y-text-only" class="a11y-btn" type="button" aria-pressed="false">Text-Only Mode</button>
+        <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false">High Contrast</button>
+        <button id="a11y-motion" class="a11y-btn" type="button" aria-pressed="false">Reduce Motion</button>
+        <button id="a11y-font-dec" class="a11y-btn" type="button" aria-label="Decrease text size">A-</button>
+        <button id="a11y-font-inc" class="a11y-btn" type="button" aria-label="Increase text size">A+</button>
+        <button id="a11y-reset" class="a11y-btn" type="button">Reset</button>
+      </div>
+      <div class="a11y-group">
+        <a href="#accessibility" class="a11y-link">Assistive Software &amp; Help</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>AirAsia<span class="brand-sub">Corporate Portal</span></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="sitemap.html" class="active" aria-current="page">Site Map &amp; Search</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" type="button" data-open-login>
+          <span id="member-status-badge">Member Login</span>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-hero-anim>Navigation, Accessibility &amp; Credentials</span>
+        <h1 data-hero-anim>Site Map, Search Engine &amp; Project Authority.</h1>
+        <p class="lead" style="margin-top:16px;" data-hero-anim>
+          Search across every section of the AirAsia Corporate Portal, access assistive software resources, and inspect our 6-member UiTM IMD318 team credentials and publication dates.
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. LIVE SITE SEARCH ENGINE (FROSTED GLASS BAND) -->
+    <section id="search" class="section section-glass-band">
+      <div class="container">
+        <div class="panel" data-reveal>
+          <h2 style="margin-bottom:10px;">Search This Website</h2>
+          <p style="color:var(--ink-secondary);margin-bottom:18px;">Type any keyword (e.g. <em>3D globe</em>, <em>santan</em>, <em>competitors</em>, <em>video</em>, <em>guestbook</em>, <em>accessibility</em>) to jump straight to that section.</p>
+          <div class="form-group" style="margin-bottom:18px;">
+            <label for="site-search-input">Search Keywords</label>
+            <input id="site-search-input" type="search" placeholder="Search pages, services, destinations, or multimedia...">
+          </div>
+          <div id="site-search-results" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VISUAL SITE MAP -->
+    <section id="sitemap" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2>Complete Visual Site Map</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">01 • index.html</div>
+              <h3><a href="index.html">Home</a></h3>
+              <p>3D Three.js Flight Route Globe, live route ticker, interactive Fare Estimator, 3D Flip Boarding Pass, animated stats, and promo video.</p>
+            </div>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">02 • about.html</div>
+              <h3><a href="about.html">About AirAsia</a></h3>
+              <p>Corporate profile, Vision/Mission/Values, 2001–2026 history timeline, and Malaysian/ASEAN airline competitors comparison table.</p>
+            </div>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">03 • services.html</div>
+              <h3><a href="services.html">Flights &amp; Services</a></h3>
+              <p>Interactive Tabs (Cabin, Santan, AirAsia MOVE, Teleport), Baggage &amp; Add-On Calculator, and Cabin Policies Accordion.</p>
+            </div>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">04 • destinations.html</div>
+              <h3><a href="destinations.html">Destinations &amp; Media</a></h3>
+              <p>Region-filterable destination gallery, local HTML5 promo video with captions, local boarding chime audio, and route data log.</p>
+            </div>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">05 • contact.html</div>
+              <h3><a href="contact.html">Contact &amp; Guestbook</a></h3>
+              <p>Validated contact form, RedQ HQ details, live JavaScript Traveller Guestbook (DOM + localStorage), and FAQ Accordion.</p>
+            </div>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">06 • sitemap.html</div>
+              <h3><a href="sitemap.html">Site Map &amp; Authority</a></h3>
+              <p>Live site search engine, visual site map, accessibility &amp; assistive software links, 6-member UiTM team table, and date logs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ACCESSIBILITY & ASSISTIVE SOFTWARE LINKS (EXPLICIT RUBRIC REQUIREMENT) -->
+    <section id="accessibility" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">WCAG 2.1 AA Compliance</span>
+            <h2>Accessibility Features &amp; Support Software</h2>
+            <p>Every page includes our top Accessibility Bar (Text-Only Mode, High Contrast, Reduce Motion, and Font Size Controls). Below are recommended free &amp; built-in assistive software tools for visitors with visual or motor impairments:</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">WINDOWS SCREEN READER</div>
+              <h3>NVDA (NonVisual Desktop Access)</h3>
+              <p>Free, open-source screen reader for Windows supporting semantic HTML landmarks and ARIA live regions.</p>
+              <p style="margin-top:12px;"><a href="https://www.nvaccess.org/download/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Download NVDA ↗</a></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">APPLE ACCESSIBILITY</div>
+              <h3>VoiceOver (macOS &amp; iOS)</h3>
+              <p>Built-in screen reader and keyboard navigation suite for Apple Mac, iPad, and iPhone devices.</p>
+              <p style="margin-top:12px;"><a href="https://www.apple.com/accessibility/vision/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">VoiceOver Guide ↗</a></p>
+            </div>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card-body">
+              <div class="card-meta">ANDROID &amp; MAGNIFICATION</div>
+              <h3>TalkBack &amp; JAWS Support</h3>
+              <p>Compatible with Android TalkBack screen reader and Freedom Scientific JAWS magnification &amp; speech tools.</p>
+              <p style="margin-top:12px;"><a href="https://www.freedomscientific.com/products/software/jaws/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Explore JAWS ↗</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEAM AUTHORITY & CREDENTIALS (6 PLACEHOLDER MEMBERS) -->
+    <section id="authority" class="section section-glass-band">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Authorship &amp; Responsibility</span>
+            <h2>IMD318 Group Project Team (6 Members)</h2>
+            <p>Replace the placeholder names and Student IDs below with your actual group details before final submission to UiTM.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap" data-reveal>
+          <table>
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Member Name (Placeholder)</th>
+                <th>Student ID</th>
+                <th>Group</th>
+                <th>Role &amp; Responsibility</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td>1</td>
+                <td>[Member 1 — Group Leader / Web Developer]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Project Coordination, Website Architecture, HTML/CSS/JS &amp; 3D Development, GitHub Hosting</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>[Member 2 Full Name]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Company Research (AirAsia Profile, Vision, Mission &amp; History) &amp; Report Writing</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>[Member 3 Full Name]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Competitor &amp; Target Audience Analysis, SWOT &amp; Report Formatting</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>[Member 4 Full Name]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Content Copywriting (Services, Santan, Destinations) &amp; Proofreading</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>[Member 5 Full Name]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Design Rationale Documentation, Testing &amp; Usability Verification</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>[Member 6 Full Name]</td>
+                <td>2024XXXXXX</td>
+                <td>[Group A–F]</td>
+                <td>Presentation Slide Design, Script Preparation &amp; Q&amp;A Coordination</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Publication & Data Collection Dates Log -->
+        <div class="panel" style="margin-top:28px;" data-reveal>
+          <h3 style="margin-bottom:12px;">Publication, Revision &amp; Data Collection Dates</h3>
+          <ul style="list-style:none;display:grid;gap:8px;color:var(--ink-secondary);font-family:var(--font-mono);font-size:0.88rem;">
+            <li>• <strong>Website Creation Date:</strong> 1 December 2026</li>
+            <li>• <strong>Last Updated Date:</strong> 6 December 2026</li>
+            <li>• <strong>Corporate &amp; Competitor Data Collection:</strong> 1–5 December 2026</li>
+            <li>• <strong>Institution:</strong> Faculty of Information Management, Universiti Teknologi MARA (UiTM) — Course IMD318</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AirAsia Corporate Portal</h4>
+          <p style="font-size:0.9rem;color:#CBD5E1;margin-bottom:14px;">Academic corporate website project representing AirAsia Berhad (Capital A), developed for <strong>IMD318</strong>, UiTM.</p>
+          <p style="font-size:0.82rem;color:#94A3B8;"><strong>Statement of Responsibility:</strong> Created by IMD318 Group Project Team (6 Members).</p>
+        </div>
+        <div>
+          <h4>Site Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About AirAsia</a></li>
+            <li><a href="services.html">Flights &amp; Services</a></li>
+            <li><a href="destinations.html">Destinations &amp; Media</a></li>
+            <li><a href="contact.html">Contact &amp; Guestbook</a></li>
+            <li><a href="sitemap.html">Site Map &amp; Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>External Resources</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.airasia.com" target="_blank" rel="noopener noreferrer">AirAsia Official Website ↗</a></li>
+            <li><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener noreferrer">W3C Web Accessibility Initiative ↗</a></li>
+            <li><a href="https://www.nvaccess.org" target="_blank" rel="noopener noreferrer">NVDA Screen Reader ↗</a></li>
+            <li><a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages Docs ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Publication &amp; Data Dates</h4>
+          <div class="footer-dates">
+            <div>Created: 1 December 2026</div>
+            <div>Last Updated: 6 December 2026</div>
+            <div>Data Collected: December 2026</div>
+            <div>Course: IMD318 (UiTM)</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 IMD318 Group Project Team — Universiti Teknologi MARA (UiTM).</span>
+        <span>Red &amp; White Aviation Theme • WCAG 2.1 AA Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Member Login Modal -->
+  <div id="login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-dialog">
+      <button id="close-login-modal" class="modal-close" type="button" aria-label="Close login dialog">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow">AirAsia Rewards</span>
+      <h3 id="login-modal-title" style="margin-bottom:8px;">Member Portal Sign In</h3>
+      <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:20px;">Demo login to personalize your session across all pages.</p>
+      <form id="member-login-form" style="display:grid;gap:14px;">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input id="login-email" type="email" placeholder="traveller@airasia.example" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Minimum 4 characters" required minlength="4">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Portal</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
